@@ -22,3 +22,7 @@ La `preview_url` est utilisée pour jouer la chanson. L'utilisateur doit trouver
 Sur la branche `main` se trouve l'état initial du dojo. Les dépendances utiles tout au long du dojo sont déjà installées.
 
 Les branches `correction/xxx` proposent une correction à différentes étapes.
+
+## Devcontainer
+
+Open the repository in a devcontainer to get Node.js 24 and pnpm 8. Dependencies are installed automatically; run `pnpm dev` to start Vite on port 5173.
